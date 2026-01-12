@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*::before,::after
+{
+    margin: 0;
+    box-sizing: border-box;
+}
+a
+{
+    text-decoration: none;
+    cursor: pointer;
+}
+button
+{
+    cursor: pointer;
+}
+img
+{
+   vertical-align: bottom; 
+}
+label
+{
+    display: inline-block;
+}
+html
+{
+    font-size: 10px;
+
+
+}
+
+.img-resp {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.container
+{
+    max-width:1940px;
+    margin:auto;
+    padding: 0 1rem;
+    font-family: Mona Sans system-ui;
+}
+
+.flex
+{
+    display: flex;
+}
+.text-center
+{
+    text-align: center;
+}
+.align-center
+{
+    align-items: center;
+}
+.justfy-between
+{
+    justify-content:space-between;
+}
+.justify-right
+{
+    justify-content: right;
+}
+.row
+{
+    display: grid;
+    grid-template-columns: repeat(12,1fr);
+}
+.col-1 {grid-column: span 1;}
+.col-2 {grid-column: span 2;}
+.col-3 {grid-column: span 3;}
+.col-4 {grid-column: span 4;}
+.col-5 {grid-column: span 5;}
+.col-6 {grid-column: span 6;}
+.col-7 {grid-column: span 7;}
+.col-8 {grid-column: span 8;}
+.col-9 {grid-column: span 9;}
+.col-10 {grid-column: span 10;}
+.col-11 {grid-column: span 11;}
+.col-12 {grid-column: span 12;}
+
+/*Custom css*/
+
+.wrap1
+{   width: 1920px;
+    height: 900px;
+    background-image: url(../image/wra1.webp);
+    background-repeat: no-repeat;
+    background-color: black;
+    color: white;
+    
+}
+.wrap1 ul
+{
+    list-style: none;
+    text-align: center;
+    
+}
+.wrap1 li
+{
+    flex-grow: 1;
+}
+.wrap1 a
+{
+    font-weight: 400;
+    width: 112px;
+    line-height: 21px;
+    background: linear-gradient(
+        to bottom,
+        #ffffff 0%,
+        #faf3e4 11%,
+        #e7c175 56%);
+    border-radius: 5px;
+    flex-grow: 1;
+    list-style: none;
+    display: inline-block;
+    text-align: center;
+    color: #11374A;
+    
+}
+.wrap1 .logo
+{
+    padding: 2rem 0;
+}
+.wrap1 .hero
+{
+    margin-top: 43rem;
+}
+.wrap1 .hero h1
+{
+    background: linear-gradient(to bottom,
+    #FFFFFF 0%,
+    #E6CB7B 58%,
+    #121212 100% );
+}
+
+
+/*custom css close*/
+@media screen and (max-width:1940px)/*laptop*/
+{
+    
+}
+@media screen and (max-width:1280px) /*I Pad tab Landscape*/
+{
+  
+}
+@media screen and (max-width:980px) /*I Pad tab Portrait*/
+{
+.col_t-1{grid-column: span 1;}
+.col_t-2{grid-column: span 2;}
+.col_t-3{grid-column: span 3;}
+.col_t-4{grid-column: span 4;}
+.col_t-5{grid-column: span 5;}
+.col_t-6{grid-column: span 6;}
+.col_t-7{grid-column: span 7;}
+.col_t-8{grid-column: span 8;}
+.col_t-9{grid-column: span 9;}
+.col_t-10{grid-column: span 10;}
+.col_t-11{grid-column: span 11;}
+.col_t-12{grid-column: span 12;}
+
+    
+  
+}
+@media screen and (max-width:767px) /* Mobile Landscape*/
+{
+   
+
+    
+}
+@media screen and (max-width:460px) /*Mobile portrait*/
+{
+.col_p-1{grid-column: span 1;}
+.col_p-2{grid-column: span 2;}
+.col_p-3{grid-column: span 3;}
+.col_p-4{grid-column: span 4;}
+.col_p-5{grid-column: span 5;}
+.col_p-6{grid-column: span 6;}
+.col_p-7{grid-column: span 7;}
+.col_p-8{grid-column: span 8;}
+.col_p-9{grid-column: span 9;}
+.col_p-10{grid-column: span 10;}
+.col_p-11{grid-column: span 11;}
+.col_p-12{grid-column: span 12;}
+
+}
+
